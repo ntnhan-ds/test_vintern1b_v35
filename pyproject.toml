@@ -1,0 +1,27 @@
+[project]
+name = "test-hostocr"
+version = "0.1.0"
+description = "CPU-only OCR Markdown Service"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi==0.115.12",
+    "uvicorn[standard]==0.34.2",
+    "python-multipart==0.0.20",
+    "pydantic==2.11.3",
+    "pydantic-settings==2.9.1",
+    "pillow==11.2.1",
+    "numpy==1.26.4",
+    "torch",
+    "torchvision",
+    "transformers==4.37.2",
+    "tokenizers==0.15.2",
+    "accelerate==0.27.2",
+    "timm>=0.9.12",
+    "einops>=0.7.0",
+    "sentencepiece>=0.2.0",
+    "pymupdf>=1.24",
+    "tiktoken>=0.8.0",
+]
+
+[tool.uv]
+package = false
